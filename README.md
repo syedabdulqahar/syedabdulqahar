@@ -15,7 +15,7 @@
     <a href="https://github.com/syedabdulqahar">
       <img src="https://img.shields.io/github/followers/syedabdulqahar?label=Followers&style=for-the-badge&color=2196F3&logo=github" alt="Followers">
     </a>
-    <a href="https://syed-abdul-qahar-portfolio.vercel.app">
+    <a href="https://syedabdulqahar.vercel.app">
       <img src="https://img.shields.io/badge/Portfolio-Visit-2196F3?style=for-the-badge&logo=vercel" alt="Portfolio">
     </a>
   </p>
